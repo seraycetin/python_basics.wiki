@@ -19,3 +19,8 @@ Python ist eine moderen Programmiersprache mit folgenden Eigenschaften:
 * Portabilität: auf allen Betriebssystemen lauffähig
 * freie Verfügbarkeit: Open-Source
 * Performance
+## 1.4 Erstes Programm
+```{python}
+In [1]: print("Hello World!")
+Hello World!
+```
